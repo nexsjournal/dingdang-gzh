@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="31" height="22" viewBox="0 0 31 22" style="display:inline-block;vertical-align:-5.7px;overflow:visible;transform:scale(1);margin:0 1px;" role="img" aria-label="森林">
+  <g>
+    <animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0;0.07;0.12;0.87;0.92;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" dur="4.4s" repeatCount="indefinite" />
+    <g transform="translate(15.5 11)">
+      <g>
+        <animateTransform attributeName="transform" type="scale" values="1;1;.5;.5;1.06;1;1" keyTimes="0;0.07;0.12;0.87;0.92;0.95;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.23 1 0.32 1;0.23 1 0.32 1;0.45 0 0.55 1" dur="4.4s" repeatCount="indefinite" />
+        <g transform="translate(-15.5 -11)">
+          <path d="M1.5 11V12H4C3.3 13.3 2.3 14.5 1.1 15.5L1.7 16.4C2.7 15.5 3.5 14.4 4.2 13.1V17.4H5.2V13.3C5.6 13.8 6.1 14.3 6.7 15L7.3 14.1C6.6 13.5 5.9 13 5.2 12.5V12H7.5V11H5.2V9.5H4.2V11H1.5ZM8.3 11V12H10.1C9.4 13.3 8.4 14.5 7.2 15.5L7.8 16.4C8.9 15.4 9.8 14.1 10.6 12.6V17.5H11.6V12.5C12.2 13.9 13 15.2 14.2 16.4L14.9 15.5C13.6 14.5 12.7 13.3 12.1 12H14.6V11H11.6V9.5H10.6V11H8.3ZM1.8 5.2V6.2H6.5C5.3 7.2 3.7 8.1 1.4 8.7L1.9 9.7C4.4 8.8 6.3 7.6 7.4 6.2H7.5V9.9H8.6V6.2H8.7C9.8 7.6 11.6 8.7 14.2 9.6L14.7 8.6C12.4 8 10.7 7.2 9.6 6.2H14.2V5.2H8.6V3.7H7.5V5.2H1.8Z" fill="currentColor" />
+          <path d="M22.5 6.7V7.7H25C24.2 10.3 23 12.3 21.5 13.9L22.1 14.9C23.4 13.4 24.4 11.4 25.3 8.9V17.4H26.4V8.9C27.1 11.3 28.1 13.2 29.2 14.8L29.9 13.8C28.5 12.2 27.4 10.2 26.6 7.7H29.5V6.7H26.4V3.8H25.3V6.7H22.5ZM16.5 6.7V7.7H18.8C18.2 9.6 17.4 11.3 16.1 12.8L16.6 13.9C17.5 12.6 18.3 11.2 18.8 9.6V17.4H19.9V9.6C20.4 10.2 21 11.1 21.7 12.1L22.4 11.1C21.5 10.2 20.7 9.4 19.9 8.6V7.7H22V6.7H19.9V3.8H18.8V6.7H16.5Z" fill="currentColor" />
+        </g>
+      </g>
+    </g>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.085;0.127;0.844;0.887;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" dur="4.4s" repeatCount="indefinite" />
+    <g transform="translate(15.5 11)">
+      <g>
+        <animateTransform attributeName="transform" type="scale" values="1;1;1.025;.48;.48" keyTimes="0;0.79;0.818;0.892;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" dur="4.4s" repeatCount="indefinite" />
+        <g transform="translate(-15.5 -11)">
+          <ellipse cx="15.5" cy="21.25" rx="12.3" ry="1.2" fill="#111827" opacity=".12" />
+          <g>
+            <animateTransform attributeName="transform" type="translate" values="0 3.9;0 3.9;0 -.6;0 0;0 0" keyTimes="0;0.085;0.2;0.252;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" dur="4.4s" repeatCount="indefinite" />
+            <path d="M1.5 15.2 12.8 10.6 29.6 14.6 18 19.45Z" fill="#B6D4A5" />
+            <path d="M1.5 15.2 18 19.45v1.56L1.5 16.8Z" fill="#67967C" />
+            <path d="M18 19.45 29.6 14.6v1.51L18 21.01Z" fill="#456F67" />
+            <path d="M12.4 12.65q1.5-.12 3.5.44c3.65 1.03-2.32 1.55.02 2.55 1.55.69 4.72.7 5.84 2.22l-3.84 1.6c-.18-1.74-4.07-1.9-5.28-2.84-1.33-1.12 3.98-2.31 1.92-2.82q-1.55-.45-3.2-.45Z" fill="#75C6D5" />
+            <path d="M15.44 16.15q1.41.52 3.05.72" fill="none" stroke="#D1F4EC" stroke-width=".43" stroke-linecap="round" />
+          </g>
+          <g transform="translate(11.2 12.7)">
+            <g>
+              <animateTransform attributeName="transform" type="scale" values="0 0;0 0;0.73 0.781;0.73 0.73;0.73 0.73" keyTimes="0;0.145;0.25;0.303;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" dur="4.4s" repeatCount="indefinite" />
+              <g>
+                <animateTransform attributeName="transform" type="rotate" values="0;0;5;-4;0;0" keyTimes="0;0.42;0.5;0.61;0.73;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" dur="4.4s" repeatCount="indefinite" />
+                <path d="M-.37-.15v-2.6h.74v2.6Z" fill="#785F4D" />
+                <path d="M0-11.25 2.3-7.2 1.44-7.19 3.45-3.83 2.44-3.87 4.09-1.49.06-.78-4.08-1.56-2.45-3.87-3.43-3.84-1.45-7.19-2.31-7.16Z" fill="#83B3A1" />
+                <path d="M0-11.25 2.3-7.2 1.44-7.19 3.45-3.83 2.44-3.87 4.09-1.49.06-.78Z" fill="#578E86" />
+                <path d="M-1.12-8.4-.24-9.98M-2.15-5.2l1.16-.4m-1.75 3.2 1.38-.26" stroke="#B9DAC2" stroke-width=".42" stroke-linecap="round" />
+              </g>
+            </g>
+          </g>
+          <g transform="translate(17.8 12.8)">
+            <g>
+              <animateTransform attributeName="transform" type="scale" values="0 0;0 0;0.83 0.888;0.83 0.83;0.83 0.83" keyTimes="0;0.169;0.274;0.327;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" dur="4.4s" repeatCount="indefinite" />
+              <g>
+                <animateTransform attributeName="transform" type="rotate" values="0;0;-5;4;0;0" keyTimes="0;0.42;0.5;0.61;0.73;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" dur="4.4s" repeatCount="indefinite" />
+                <path d="M-.37-.15v-2.6h.74v2.6Z" fill="#785F4D" />
+                <path d="M0-11.25 2.3-7.2 1.44-7.19 3.45-3.83 2.44-3.87 4.09-1.49.06-.78-4.08-1.56-2.45-3.87-3.43-3.84-1.45-7.19-2.31-7.16Z" fill="#6CA796" />
+                <path d="M0-11.25 2.3-7.2 1.44-7.19 3.45-3.83 2.44-3.87 4.09-1.49.06-.78Z" fill="#42796E" />
+                <path d="M-1.12-8.4-.24-9.98M-2.15-5.2l1.16-.4m-1.75 3.2 1.38-.26" stroke="#A1CDB2" stroke-width=".42" stroke-linecap="round" />
+              </g>
+            </g>
+          </g>
+          <g transform="translate(22.7 14.03)">
+            <g>
+              <animateTransform attributeName="transform" type="scale" values="0 0;0 0;0.83 0.888;0.83 0.83;0.83 0.83" keyTimes="0;0.197;0.302;0.355;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" dur="4.4s" repeatCount="indefinite" />
+              <g>
+                <animateTransform attributeName="transform" type="rotate" values="0;0;5;-4;0;0" keyTimes="0;0.42;0.5;0.61;0.73;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" dur="4.4s" repeatCount="indefinite" />
+                <path d="M-.37-.15v-2.6h.74v2.6Z" fill="#785F4D" />
+                <path d="M0-11.25 2.3-7.2 1.44-7.19 3.45-3.83 2.44-3.87 4.09-1.49.06-.78-4.08-1.56-2.45-3.87-3.43-3.84-1.45-7.19-2.31-7.16Z" fill="#4B9B7C" />
+                <path d="M0-11.25 2.3-7.2 1.44-7.19 3.45-3.83 2.44-3.87 4.09-1.49.06-.78Z" fill="#2A7667" />
+                <path d="M-1.12-8.4-.24-9.98M-2.15-5.2l1.16-.4m-1.75 3.2 1.38-.26" stroke="#87C7A7" stroke-width=".42" stroke-linecap="round" />
+              </g>
+            </g>
+          </g>
+          <g transform="translate(6.2 15.85)">
+            <g>
+              <animateTransform attributeName="transform" type="scale" values="0 0;0 0;0.83 0.888;0.83 0.83;0.83 0.83" keyTimes="0;0.231;0.336;0.389;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" dur="4.4s" repeatCount="indefinite" />
+              <g>
+                <animateTransform attributeName="transform" type="rotate" values="0;0;-5;4;0;0" keyTimes="0;0.42;0.5;0.61;0.73;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" dur="4.4s" repeatCount="indefinite" />
+                <path d="M-.37-.15v-2.6h.74v2.6Z" fill="#785F4D" />
+                <path d="M0-11.25 2.3-7.2 1.44-7.19 3.45-3.83 2.44-3.87 4.09-1.49.06-.78-4.08-1.56-2.45-3.87-3.43-3.84-1.45-7.19-2.31-7.16Z" fill="#258F75" />
+                <path d="M0-11.25 2.3-7.2 1.44-7.19 3.45-3.83 2.44-3.87 4.09-1.49.06-.78Z" fill="#116758" />
+                <path d="M-1.12-8.4-.24-9.98M-2.15-5.2l1.16-.4m-1.75 3.2 1.38-.26" stroke="#78BFA2" stroke-width=".42" stroke-linecap="round" />
+              </g>
+            </g>
+          </g>
+          <g transform="translate(11 16.72)">
+            <g>
+              <animateTransform attributeName="transform" type="scale" values="0 0;0 0;1.03 1.102;1.03 1.03;1.03 1.03" keyTimes="0;0.258;0.363;0.416;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" dur="4.4s" repeatCount="indefinite" />
+              <g>
+                <animateTransform attributeName="transform" type="rotate" values="0;0;5;-4;0;0" keyTimes="0;0.42;0.5;0.61;0.73;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" dur="4.4s" repeatCount="indefinite" />
+                <path d="M-.37-.15v-2.6h.74v2.6Z" fill="#785F4D" />
+                <path d="M0-11.25 2.3-7.2 1.44-7.19 3.45-3.83 2.44-3.87 4.09-1.49.06-.78-4.08-1.56-2.45-3.87-3.43-3.84-1.45-7.19-2.31-7.16Z" fill="#239776" />
+                <path d="M0-11.25 2.3-7.2 1.44-7.19 3.45-3.83 2.44-3.87 4.09-1.49.06-.78Z" fill="#096B5A" />
+                <path d="M-1.12-8.4-.24-9.98M-2.15-5.2l1.16-.4m-1.75 3.2 1.38-.26" stroke="#7DCAA2" stroke-width=".42" stroke-linecap="round" />
+              </g>
+            </g>
+          </g>
+          <g transform="translate(25.6 15.65)">
+            <g>
+              <animateTransform attributeName="transform" type="scale" values="0 0;0 0;1.05 1.124;1.05 1.05;1.05 1.05" keyTimes="0;0.28;0.385;0.438;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" dur="4.4s" repeatCount="indefinite" />
+              <g>
+                <animateTransform attributeName="transform" type="rotate" values="0;0;-5;4;0;0" keyTimes="0;0.42;0.5;0.61;0.73;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" dur="4.4s" repeatCount="indefinite" />
+                <path d="M-.37-.15v-2.6h.74v2.6Z" fill="#785F4D" />
+                <path d="M0-11.25 2.3-7.2 1.44-7.19 3.45-3.83 2.44-3.87 4.09-1.49.06-.78-4.08-1.56-2.45-3.87-3.43-3.84-1.45-7.19-2.31-7.16Z" fill="#358F76" />
+                <path d="M0-11.25 2.3-7.2 1.44-7.19 3.45-3.83 2.44-3.87 4.09-1.49.06-.78Z" fill="#176557" />
+                <path d="M-1.12-8.4-.24-9.98M-2.15-5.2l1.16-.4m-1.75 3.2 1.38-.26" stroke="#83BFA5" stroke-width=".42" stroke-linecap="round" />
+              </g>
+            </g>
+          </g>
+          <g transform="translate(23 17.1)">
+            <g>
+              <animateTransform attributeName="transform" type="scale" values="0 0;0 0;0.62 0.663;0.62 0.62;0.62 0.62" keyTimes="0;0.315;0.42;0.473;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" dur="4.4s" repeatCount="indefinite" />
+              <g>
+                <animateTransform attributeName="transform" type="rotate" values="0;0;5;-4;0;0" keyTimes="0;0.42;0.5;0.61;0.73;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" dur="4.4s" repeatCount="indefinite" />
+                <path d="M-.37-.15v-2.6h.74v2.6Z" fill="#785F4D" />
+                <path d="M0-11.25 2.3-7.2 1.44-7.19 3.45-3.83 2.44-3.87 4.09-1.49.06-.78-4.08-1.56-2.45-3.87-3.43-3.84-1.45-7.19-2.31-7.16Z" fill="#57A886" />
+                <path d="M0-11.25 2.3-7.2 1.44-7.19 3.45-3.83 2.44-3.87 4.09-1.49.06-.78Z" fill="#2F7B66" />
+                <path d="M-1.12-8.4-.24-9.98M-2.15-5.2l1.16-.4m-1.75 3.2 1.38-.26" stroke="#94D4AD" stroke-width=".42" stroke-linecap="round" />
+              </g>
+            </g>
+          </g>
+          <g opacity="0">
+            <animate attributeName="opacity" values="0;0;.8;0;0" keyTimes="0;0.43;0.53;0.66;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" dur="4.4s" repeatCount="indefinite" />
+            <path d="M3.3 5.86q2.6-1.46 4.56.05m10.5-2.65q2.08-1.04 3.96.02" fill="none" stroke="#70A7A3" stroke-width=".47" stroke-linecap="round" />
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

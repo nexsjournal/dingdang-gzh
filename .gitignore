@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+
+# 本地工作产物
+output/
+rewrites/
+research/
+.playwright-cli/
+
+# wrap_preview.py 生成的预览副本
+examples/*_预览_*.html

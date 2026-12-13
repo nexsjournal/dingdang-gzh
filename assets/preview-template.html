@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}} · dingdang-gzh</title>
+<style>
+  *{box-sizing:border-box}body{margin:0;background:#edf4f7;color:#152641;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}.toolbar{padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px;background:#fff;border-bottom:1px solid #dce9f5}.brand{font-weight:700;font-size:15px}.hint{margin-top:3px;font-size:12px;color:#66788a}.copy{border:0;background:#136cfc;color:white;border-radius:8px;padding:10px 15px;white-space:nowrap;font-weight:700;cursor:pointer}.stage{width:min(100%,414px);margin:28px auto;background:#fff;min-height:600px}#article-content{padding:0 16px}.notice{font-size:12px;color:#66788a;text-align:center;padding:0 16px 28px}@media(max-width:450px){.toolbar{padding:12px 14px}.stage{margin:0 auto 22px}}
+</style>
+</head>
+<body>
+<header class="toolbar"><div><div class="brand">dingdang-gzh · 手机预览</div><div class="hint">本地效果仅供检查；保存草稿后请再次核验</div></div><button class="copy" type="button" onclick="copyArticle()">复制正文</button></header>
+<main class="stage"><div id="article-content"><!--GZH_CONTENT--></div></main>
+<p class="notice" id="notice">固定横幅与正文配图进入微信后需确认上传成功。</p>
+<script>
+function copyArticle(){
+  const range=document.createRange();range.selectNodeContents(document.getElementById('article-content'));
+  const selection=window.getSelection();selection.removeAllRanges();selection.addRange(range);
+  let copied=false;try{copied=document.execCommand('copy')}catch(e){}selection.removeAllRanges();
+  document.getElementById('notice').textContent=copied?'已复制正文。粘贴后请核对图片并保存草稿。':'复制失败，请手动选择正文并复制。';
+}
+</script>
+</body>
+</html>

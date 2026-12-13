@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="270" viewBox="0 0 1000 270" role="img" aria-label="同一段口播先框出重录，再移除重录，最后将杯子镜头对齐第一句并保留换气间隔" data-process-motion="storyboard" font-family="PingFang SC, Microsoft YaHei, sans-serif" style="display:block;width:100%;height:auto;letter-spacing:0;">
+  <rect x="1" y="1" width="998" height="268" rx="24" fill="#FFFFFF" stroke="#DCE6EF" stroke-width="2" />
+  <text x="70" y="56" font-size="23" font-family="ui-monospace,Menlo,monospace" font-weight="700" fill="#136CFC">01</text>
+  <text x="116" y="57" font-size="30" font-weight="700" fill="#152641">圈出重来</text>
+  <path d="M70 76h270" stroke="#DCE6EF" stroke-width="2" />
+  <rect x="70" y="74" width="0" height="4" rx="2" fill="#136CFC">
+    <animate attributeName="width" values="0;0;270;270;0" keyTimes="0;0.045;0.155;.94;1" dur="7.6s" repeatCount="indefinite" />
+  </rect>
+  <text x="365" y="56" font-size="23" font-family="ui-monospace,Menlo,monospace" font-weight="700" fill="#136CFC">02</text>
+  <text x="411" y="57" font-size="30" font-weight="700" fill="#152641">移开重录</text>
+  <path d="M365 76h270" stroke="#DCE6EF" stroke-width="2" />
+  <rect x="365" y="74" width="0" height="4" rx="2" fill="#136CFC">
+    <animate attributeName="width" values="0;0;270;270;0" keyTimes="0;0.265;0.375;.94;1" dur="7.6s" repeatCount="indefinite" />
+  </rect>
+  <text x="660" y="56" font-size="23" font-family="ui-monospace,Menlo,monospace" font-weight="700" fill="#136CFC">03</text>
+  <text x="706" y="57" font-size="30" font-weight="700" fill="#152641">对齐镜头</text>
+  <path d="M660 76h270" stroke="#DCE6EF" stroke-width="2" />
+  <rect x="660" y="74" width="0" height="4" rx="2" fill="#136CFC">
+    <animate attributeName="width" values="0;0;270;270;0" keyTimes="0;0.590;0.700;.94;1" dur="7.6s" repeatCount="indefinite" />
+  </rect>
+  <path d="m348 167 7 7-7 7m295-14 7 7-7 7" fill="none" stroke="#ABC2DD" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <g data-storyboard-act="1" transform="translate(70 108)">
+    <path d="M0 27h270M0 113h270" fill="none" stroke="#E2EAF0" stroke-width="3" />
+    <path d="M14 37h242M14 73h242M14 107h242" fill="none" stroke="#D7E4EA" stroke-width="3" />
+    <path d="M14 13V117m39-104V117m41-104V117m40-104V117m40-104V117m41-104V117m41-104V117" fill="none" stroke="#EAF0F3" stroke-width="2" />
+    <g transform="translate(80 40)">
+      <path d="M0 0h150v29H0Z" fill="#D3E4F1" stroke="#88ABC5" stroke-width="3" />
+      <path d="M11 22v-11h15v11m-15 0h15m1-9h3q5 5-3 7M50 23V5h22v18m-11-17v17m-11-9h22" fill="none" stroke="#527F9E" stroke-width="3" stroke-linecap="round" />
+    </g>
+    <g transform="translate(36 78)">
+      <rect width="51" height="25" rx="4" fill="#FDE1BD" />
+      <path d="M8 9v7 M13 5v15 M18 6v13 M23 8v9 M28 4.5v16 M33 8.5v8 M38 10v5 M43 11v3" fill="none" stroke="#A75F39" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g transform="translate(100 78)">
+      <rect width="70" height="25" rx="4" fill="#BAE3D9" />
+      <path d="M8 8.5v8 M13 5.5v14 M18 9v7 M23 6.5v12 M28 3.5v18 M33 7v11 M38 10.5v4 M43 7.5v10 M48 5v15 M53 7v11 M58 8v9" fill="none" stroke="#227B72" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g transform="translate(188 78)">
+      <rect width="66" height="25" rx="4" fill="#BAE3D9" />
+      <path d="M8 9.5v6 M13 7.5v10 M18 4.5v16 M23 6v13 M28 10v5 M33 8.5v8 M38 6.5v12 M43 9.5v6 M48 8v9 M53 10v5 M58 11v3" fill="none" stroke="#227B72" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="18 0;18 0;63 0;63 0;18 0" keyTimes="0;.035;.19;.96;1" dur="7.6s" repeatCount="indefinite" />
+      <path d="M-6 17H6L0 23Z" fill="#136CFC" />
+      <path d="M0 22v92" stroke="#136CFC" stroke-width="3" />
+    </g>
+    <rect x="33" y="75" width="57" height="31" rx="5" fill="none" stroke="#DB9457" stroke-width="3" opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.095;.185;.91;.97;1" dur="7.6s" repeatCount="indefinite" />
+    </rect>
+  </g>
+  <g data-storyboard-act="2" transform="translate(365 108)">
+    <path d="M0 27h270M0 113h270" fill="none" stroke="#E2EAF0" stroke-width="3" />
+    <path d="M14 37h242M14 73h242M14 107h242" fill="none" stroke="#D7E4EA" stroke-width="3" />
+    <path d="M14 13V117m39-104V117m41-104V117m40-104V117m40-104V117m41-104V117m41-104V117" fill="none" stroke="#EAF0F3" stroke-width="2" />
+    <g transform="translate(80 40)">
+      <path d="M0 0h150v29H0Z" fill="#D3E4F1" stroke="#88ABC5" stroke-width="3" />
+      <path d="M11 22v-11h15v11m-15 0h15m1-9h3q5 5-3 7M50 23V5h22v18m-11-17v17m-11-9h22" fill="none" stroke="#527F9E" stroke-width="3" stroke-linecap="round" />
+    </g>
+    <g transform="translate(100 78)">
+      <rect width="70" height="25" rx="4" fill="#BAE3D9" />
+      <path d="M8 8.5v8 M13 5.5v14 M18 9v7 M23 6.5v12 M28 3.5v18 M33 7v11 M38 10.5v4 M43 7.5v10 M48 5v15 M53 7v11 M58 8v9" fill="none" stroke="#227B72" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g transform="translate(188 78)">
+      <rect width="66" height="25" rx="4" fill="#BAE3D9" />
+      <path d="M8 9.5v6 M13 7.5v10 M18 4.5v16 M23 6v13 M28 10v5 M33 8.5v8 M38 6.5v12 M43 9.5v6 M48 8v9 M53 10v5 M58 11v3" fill="none" stroke="#227B72" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g>
+      <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.42;.52;.98;1" dur="7.6s" repeatCount="indefinite" />
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 0;0 -33;0 -33;0 0" keyTimes="0;.335;.47;.96;1" dur="7.6s" repeatCount="indefinite" />
+        <g transform="translate(36 78)">
+          <rect width="51" height="25" rx="4" fill="#FDE1BD" />
+          <path d="M8 9v7 M13 5v15 M18 6v13 M23 8v9 M28 4.5v16 M33 8.5v8 M38 10v5 M43 11v3" fill="none" stroke="#A75F39" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+        </g>
+      </g>
+    </g>
+    <rect x="35" y="77" width="53" height="27" rx="4" fill="none" stroke="#D69356" stroke-width="3" stroke-dasharray="5 5" opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.295;.34;.92;.97;1" dur="7.6s" repeatCount="indefinite" />
+    </rect>
+    <g transform="translate(100 0)">
+      <path d="M-6 17H6L0 23Z" fill="#136CFC" />
+      <path d="M0 22v92" stroke="#136CFC" stroke-width="3" />
+    </g>
+  </g>
+  <g data-storyboard-act="3" transform="translate(660 108)">
+    <path d="M0 27h270M0 113h270" fill="none" stroke="#E2EAF0" stroke-width="3" />
+    <path d="M14 37h242M14 73h242M14 107h242" fill="none" stroke="#D7E4EA" stroke-width="3" />
+    <path d="M14 13V117m39-104V117m41-104V117m40-104V117m40-104V117m41-104V117m41-104V117" fill="none" stroke="#EAF0F3" stroke-width="2" />
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 0;20 0;20 0;0 0" keyTimes="0;.59;.735;.96;1" dur="7.6s" repeatCount="indefinite" />
+      <g transform="translate(80 40)">
+        <path d="M0 0h150v29H0Z" fill="#D3E4F1" stroke="#88ABC5" stroke-width="3" />
+        <path d="M11 22v-11h15v11m-15 0h15m1-9h3q5 5-3 7M50 23V5h22v18m-11-17v17m-11-9h22" fill="none" stroke="#527F9E" stroke-width="3" stroke-linecap="round" />
+      </g>
+    </g>
+    <g transform="translate(100 78)">
+      <rect width="70" height="25" rx="4" fill="#BAE3D9" />
+      <path d="M8 8.5v8 M13 5.5v14 M18 9v7 M23 6.5v12 M28 3.5v18 M33 7v11 M38 10.5v4 M43 7.5v10 M48 5v15 M53 7v11 M58 8v9" fill="none" stroke="#227B72" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g transform="translate(188 78)">
+      <rect width="66" height="25" rx="4" fill="#BAE3D9" />
+      <path d="M8 9.5v6 M13 7.5v10 M18 4.5v16 M23 6v13 M28 10v5 M33 8.5v8 M38 6.5v12 M43 9.5v6 M48 8v9 M53 10v5 M58 11v3" fill="none" stroke="#227B72" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <path d="M173 101v7h12v-7" fill="none" stroke="#A97443" stroke-width="3" stroke-linecap="round" />
+    <g transform="translate(100 0)">
+      <path d="M-6 17H6L0 23Z" fill="#136CFC" />
+      <path d="M0 22v92" stroke="#136CFC" stroke-width="3">
+        <animate attributeName="stroke" values="#136CFC;#136CFC;#158A6E;#158A6E;#136CFC" keyTimes="0;.71;.76;.96;1" dur="7.6s" repeatCount="indefinite" />
+      </path>
+    </g>
+    <g transform="translate(230 129)">
+      <g opacity="0">
+        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.73;.79;.93;.97;1" dur="7.6s" repeatCount="indefinite" />
+        <circle r="14" fill="#C3F84A" />
+        <path d="M-6 0l4 4 8-9" fill="none" stroke="#245953" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+    </g>
+  </g>
+</svg>

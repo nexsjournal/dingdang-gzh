@@ -1,0 +1,4 @@
+Pillow>=10.0
+playwright>=1.40
+matplotlib>=3.7
+fonttools>=4.39

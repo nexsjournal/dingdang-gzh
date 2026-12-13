@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="22" viewBox="0 0 60 22" style="display:inline-block;vertical-align:-5.7px;overflow:visible;transform:scale(1);margin:0 1px;" role="img" aria-label="绘本故事">
+  <g>
+    <animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0;0.07;0.12;0.87;0.92;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" dur="4.4s" repeatCount="indefinite" />
+    <g transform="translate(30 11)">
+      <g>
+        <animateTransform attributeName="transform" type="scale" values="1;1;.5;.5;1.06;1;1" keyTimes="0;0.07;0.12;0.87;0.92;0.95;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.23 1 0.32 1;0.23 1 0.32 1;0.45 0 0.55 1" dur="4.4s" repeatCount="indefinite" />
+        <g transform="translate(-30 -11)">
+          <path d="M5.6 14.5C4.2 15 2.5 15.5 0.6 15.8L0.8 16.9C2.6 16.5 4.2 16.1 5.6 15.5V14.5ZM3 3.7C2.5 5.5 1.9 7.1 1.1 8.5C1 8.7 0.8 8.8 0.6 8.9L0.9 9.9C1.7 9.8 2.5 9.6 3.3 9.5C2.5 10.9 1.9 11.9 1.3 12.5C1.2 12.6 1 12.7 0.9 12.8L1.1 13.8C2.5 13.6 3.9 13.2 5.3 12.7V11.7C4.3 12.1 3.4 12.4 2.4 12.6C3.2 11.5 4.3 9.7 5.6 7.1L4.6 6.7C4.3 7.3 4 7.9 3.8 8.5C3.1 8.6 2.5 8.7 1.9 8.8C2.6 7.7 3.3 6.1 4 4.1L3 3.7ZM9.5 3.8C8.6 5.7 7.2 7.1 5.5 8.2L6.1 9.2C7.7 8.1 9 6.7 10 4.8C10.9 6.5 12.2 7.9 13.9 9.1L14.5 8.2C12.6 6.9 11.3 5.5 10.5 3.8H9.5ZM12.2 13.4 11.3 13.7C11.6 14.2 11.9 14.8 12.2 15.4C10.7 15.8 9.2 16 7.6 16.1C8.4 15.2 9.1 14 9.6 12.6H14.2V11.5H5.9V12.6H8.5C7.9 14.1 7.2 15.3 6.3 16.3L6.6 17.2C8.7 17 10.7 16.7 12.6 16.3C12.8 16.7 12.9 17.1 13.1 17.6L14.1 17.2C13.5 15.8 12.9 14.6 12.2 13.4ZM7.2 8.6V9.6H12.7V8.6H7.2Z" fill="currentColor" />
+          <path d="M16.1 6.5V7.5H21C19.9 10.2 18.1 12.4 15.6 14.1L16.2 15.1C18.8 13.1 20.7 10.6 21.8 7.5H21.9V13.4H18.9V14.4H21.9V17.5H23.1V14.4H26.3V13.4H23.1V7.5H23.2C24.2 10.3 26 12.7 28.7 14.9L29.4 13.9C26.8 12.1 25 9.9 24 7.5H28.9V6.5H23.1V3.8H21.9V6.5H16.1Z" fill="currentColor" />
+          <path d="M38 9.3C38.5 11 39.2 12.5 40 13.8C39.2 14.9 38.1 15.8 36.8 16.5L37.4 17.4C38.6 16.7 39.7 15.8 40.6 14.7C41.5 15.9 42.5 16.8 43.8 17.5L44.4 16.6C43.1 16 42.1 15 41.2 13.8C42.3 12.1 42.9 9.9 43 7.4H44.1V6.3H39.3C39.6 5.6 39.8 4.8 39.9 3.9L38.9 3.7C38.5 6.3 37.6 8.4 36.3 9.9L37 10.7C37.4 10.3 37.7 9.8 38 9.3ZM39 7.4H42C41.9 9.5 41.4 11.4 40.6 12.9C39.8 11.6 39.1 10 38.6 8.2C38.7 7.9 38.8 7.6 39 7.4ZM36.7 11H34.6V7.9H37.1V6.9H34.6V3.9H33.6V6.9H30.8V7.9H33.6V11H31.5V17.3H32.5V16.2H36.7V11ZM32.5 15.2V12H35.7V15.2H32.5Z" fill="currentColor" />
+          <path d="M47.5 6.5V9.4H52V10.3H47V11.2H52V12.3H45.7V13.2H52V14.3H47V15.2H52V15.9C52 16.3 51.8 16.5 51.3 16.5C50.8 16.5 50.2 16.5 49.6 16.4L49.9 17.4H51.7C52.6 17.4 53 17 53 16.2V15.2H57.7V13.2H59.3V12.3H57.7V10.3H53V9.4H57.5V6.5H53V5.5H58.9V4.6H53V3.7H52V4.6H46.1V5.5H52V6.5H47.5ZM56.4 8.6H53V7.3H56.4V8.6ZM52 8.6H48.6V7.3H52V8.6ZM53 11.2H56.7V12.3H53V11.2ZM56.7 13.2V14.3H53V13.2H56.7Z" fill="currentColor" />
+        </g>
+      </g>
+    </g>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.085;0.127;0.844;0.887;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" dur="4.4s" repeatCount="indefinite" />
+    <ellipse cx="30" cy="20" rx="21.5" ry="1.2" fill="#111827" opacity=".12" />
+    <g transform="translate(30 15)">
+      <g>
+        <animateTransform attributeName="transform" type="scale" values=".25 .12;.25 .12;1.038 1.04;1 1;1 1;.43 .14;.43 .14" keyTimes="0;0.085;0.21;0.27;0.78;0.89;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" dur="4.4s" repeatCount="indefinite" />
+        <g transform="translate(-30 -15)">
+          <path d="M9 11Q22 8 30 12Q38 8 51 11L55 16.8 54 18.25Q39 16.3 30 20Q20 16.3 6 18.25L5 17Z" fill="#08775F" />
+          <path d="M9.4 10.2Q21 8.25 30 12Q39 8.25 50.6 10.2L53.4 16.65Q39 14.9 30 18.85Q21 14.9 6.6 16.65Z" fill="#D7C7A8" />
+          <path d="M9.4 9.35Q20.25 7.7 30 11.25V18Q20.5 14.4 6.8 15.9Z" fill="#FFF9EB" />
+          <path d="M30 11.25Q39.75 7.7 50.6 9.35L53.2 15.9Q39.5 14.4 30 18Z" fill="#F0E1C7" />
+          <path d="M30 11.3V18M9 14.8Q20 13.7 28 16.5M32 16.5Q40 13.7 51 14.8" fill="none" stroke="#BDA884" stroke-width=".42" opacity=".78" />
+          <path d="M11 11.45Q16 11 19.5 11.6M10.4 12.4Q15.6 12 18 12.5M40 11.8Q44 10.8 49 11.5M42 12.5Q46 11.8 49.5 12.4" fill="none" stroke="#A49E87" stroke-width=".42" stroke-linecap="round" />
+        </g>
+      </g>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.19;0.208;0.375;0.398;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" dur="4.4s" repeatCount="indefinite" />
+      <path d="M30 11.25Q39.7 7.7 50.5 9.45L53.2 15.85Q40 14.45 30 18Z" fill="#FFF9EB" stroke="#CEBD9D" stroke-width=".35">
+        <animate attributeName="d" values="M30 11.25Q39.7 7.7 50.5 9.45L53.2 15.85Q40 14.45 30 18Z;M30 11.25Q39.7 7.7 50.5 9.45L53.2 15.85Q40 14.45 30 18Z;M30 11.25Q35.7 3.2 37 2.4L39.5 8.2Q34 11.1 30 18Z;M30 11.25Q29.4 3.7 28.2 2.6L29.7 9Q30.2 12.9 30 18Z;M30 11.25Q19.8 7.6 9.5 9.4L6.8 15.85Q19.8 14.45 30 18Z;M30 11.25Q19.8 7.6 9.5 9.4L6.8 15.85Q19.8 14.45 30 18Z" keyTimes="0;0.2;0.265;0.31;0.385;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.23 1 0.32 1;0 0 1 1;0.45 0 0.55 1;0.45 0 0.55 1" dur="4.4s" repeatCount="indefinite" />
+        <animate attributeName="fill" values="#F1E4CB;#F1E4CB;#FFF9EB;#E3CFAD;#FFF9EB;#FFF9EB" keyTimes="0;0.2;0.265;0.31;0.385;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" dur="4.4s" repeatCount="indefinite" />
+      </path>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.35;0.44;0.77;0.84;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" dur="4.4s" repeatCount="indefinite" />
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 5.5;0 5.5;0 -.6;0 0;0 0" keyTimes="0;0.34;0.46;0.51;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" dur="4.4s" repeatCount="indefinite" />
+        <path d="M14 12.5 24.5 7.5 31.6 12.5 40 9.3 47 13.5 36.7 14.5 30 16.8 20.8 14.7Z" fill="#A7E1C9" />
+        <path d="M25 12.7 28.8 12.4 34 13.75 28 14.75 29.5 16.15 27.75 15.8 25.6 14.4 31.55 13.7Z" fill="#F5EEE0" />
+        <path d="M16 11V7.3M42 12V7.2" stroke="#875D45" stroke-width=".65" />
+        <path d="M12.7 10.55 16 4.25 19.25 10.6 16 11.2ZM39.1 11.4 42 5.5 45 11.45 42 12Z" fill="#0DA77D" />
+        <path d="M16 4.25 19.25 10.6 16 11.2ZM42 5.5 45 11.45 42 12Z" fill="#08775F" />
+        <path d="M24 8.05 29 7.55V12.9L24 13.15Z" fill="#FFF0C7" />
+        <path d="M29 7.55 33 9.4V12.25L29 12.9Z" fill="#D7AB72" />
+        <path d="M22.7 8.55 26.8 4.3 30.5 8.05 24 8.8Z" fill="#EA7364" />
+        <path d="M26.8 4.3 31.05 5.85 34 9.8 30.5 8.05Z" fill="#AC4948" />
+        <path d="M25.5 12.95V10.65L27.05 10.5V12.85" fill="#B77B54" />
+        <path d="M30 9.75 31.5 10.2V11.35L30 10.95Z" fill="#F8FCFF" />
+      </g>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.47;0.53;0.69;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" dur="4.4s" repeatCount="indefinite" />
+      <path transform="translate(37.5 4.4)" d="M0-2.1 .47-.48 2 0 .47.48 0 2.1-.47.48-2 0-.47-.48Z" fill="#FBBF24" />
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.55;0.61;0.74;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" dur="4.4s" repeatCount="indefinite" />
+      <path transform="translate(21 4.8)" d="M0-2.1 .47-.48 2 0 .47.48 0 2.1-.47.48-2 0-.47-.48Z" fill="#34D399" />
+    </g>
+  </g>
+</svg>

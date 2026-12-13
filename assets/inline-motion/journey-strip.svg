@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="172.67" height="28" viewBox="0 0 148 24" style="display:inline-block;vertical-align:-7px;overflow:visible;margin:0 2px;" aria-hidden="true" data-inline-motion="journey-strip"><g opacity="0" data-inline-loop-fade="true"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.01;.05;.94;.98;1" dur="7.2s" repeatCount="indefinite"/><g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.02;.08;.92;.97;1" dur="7.2s" repeatCount="indefinite"/>
+<rect x="2" y="2.4" width="144" height="19.2" rx="9.6" fill="#F4F8FF" stroke="#DCE6EF" stroke-width=".7"/>
+</g>
+  <path d="M8 12H140" stroke="#D5DAE1" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M8 12H140" pathLength="100" fill="none" stroke="#136CFC" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="100" stroke-dashoffset="100">
+    <animate attributeName="stroke-dashoffset" values="100;100;0;0;100" keyTimes="0;.12;.56;.9;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.23 1 0.32 1;0.45 0 0.55 1;0.45 0 0.55 1" dur="7.2s" repeatCount="indefinite"/>
+  </path>
+  <circle cx="8" cy="12" r="3.2" fill="#FFFFFF" stroke="#152641" stroke-width="1"/>
+  <circle cx="52" cy="12" r="3.2" fill="#FFFFFF" stroke="#152641" stroke-width="1"/>
+  <circle cx="96" cy="12" r="3.2" fill="#FFFFFF" stroke="#152641" stroke-width="1"/>
+  <circle cx="140" cy="12" r="3.2" fill="#FFFFFF" stroke="#152641" stroke-width="1"/>
+  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.11;.13;.24;.28;1" dur="7.2s" repeatCount="indefinite"/><circle cx="8" cy="12" r="4.4" fill="#C3F84A" stroke="#152641" stroke-width=".8"/></g>
+  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.26;.28;.4;.44;1" dur="7.2s" repeatCount="indefinite"/><circle cx="52" cy="12" r="4.4" fill="#C3F84A" stroke="#152641" stroke-width=".8"/></g>
+  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.42;.44;.56;.62;1" dur="7.2s" repeatCount="indefinite"/><circle cx="96" cy="12" r="4.4" fill="#C3F84A" stroke="#152641" stroke-width=".8"/></g>
+  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.62;.64;.84;.9;1" dur="7.2s" repeatCount="indefinite"/><circle cx="140" cy="12" r="4.4" fill="#C3F84A" stroke="#152641" stroke-width=".8"/><path d="M137.6 12l1.5 1.5 3-3.3" fill="none" stroke="#152641" stroke-width=".9" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(8 12)">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 0;44 0;88 0;132 0;132 0" keyTimes="0;.08;.25;.45;.66;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.23 1 0.32 1;0.23 1 0.32 1;0.23 1 0.32 1;0.45 0 0.55 1" dur="7.2s" repeatCount="indefinite"/>
+      <path d="M0 -6 1.8 -1.8 6 -1.8 2.6 1 3.8 5.2 0 2.8 -3.8 5.2 -2.6 1 -6 -1.8 -1.8 -1.8Z" fill="#F7C438" stroke="#A65A09" stroke-width=".7" stroke-linejoin="round"/>
+    </g>
+  </g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.2;.26;.9;.96;1" dur="7.2s" repeatCount="indefinite"/><g fill="none" stroke="#136CFC" stroke-width=".7"><circle cx="8" cy="12" r="5"><animate attributeName="r" values="3.2;7.2;4" keyTimes="0;.3;1" dur="2.4s" repeatCount="indefinite"/></circle><circle cx="52" cy="12" r="5"><animate attributeName="r" values="3.2;7.2;4" keyTimes="0;.42;1" dur="2.4s" repeatCount="indefinite"/></circle><circle cx="96" cy="12" r="5"><animate attributeName="r" values="3.2;7.2;4" keyTimes="0;.54;1" dur="2.4s" repeatCount="indefinite"/></circle><circle cx="140" cy="12" r="5"><animate attributeName="r" values="3.2;7.2;4" keyTimes="0;.66;1" dur="2.4s" repeatCount="indefinite"/></circle></g></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.66;.7;.86;.94;1" dur="7.2s" repeatCount="indefinite"/><circle cx="140" cy="12" r="6.2" fill="none" stroke="#C3F84A" stroke-width="1"><animate attributeName="r" values="4;8;5" keyTimes="0;.68;1" dur="2.4s" repeatCount="indefinite"/></circle></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.22;.28;.7;.78;1" dur="7.2s" repeatCount="indefinite"/><circle cx="18" cy="12" r=".75" fill="#F7C438"><animateTransform attributeName="transform" type="translate" values="0 0;0 0;12 0;22 0" keyTimes="0;.28;.42;.56" calcMode="spline" keySplines="0.45 0 0.55 1;0.23 1 0.32 1;0.45 0 0.55 1" dur="7.2s" repeatCount="indefinite"/></circle><circle cx="62" cy="12" r=".6" fill="#F7C438"><animateTransform attributeName="transform" type="translate" values="0 0;0 0;12 0;22 0" keyTimes="0;.38;.52;.66" calcMode="spline" keySplines="0.45 0 0.55 1;0.23 1 0.32 1;0.45 0 0.55 1" dur="7.2s" repeatCount="indefinite"/></circle><circle cx="106" cy="12" r=".5" fill="#F7C438"><animateTransform attributeName="transform" type="translate" values="0 0;0 0;12 0;22 0" keyTimes="0;.5;.64;.78" calcMode="spline" keySplines="0.45 0 0.55 1;0.23 1 0.32 1;0.45 0 0.55 1" dur="7.2s" repeatCount="indefinite"/></circle></g></g></svg>
