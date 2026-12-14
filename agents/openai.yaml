@@ -1,4 +1,4 @@
 interface:
   display_name: "dingdang-gzh"
   short_description: "公众号内容写作、最新行内 SVG 动画、排版与草稿"
-  default_prompt: "使用 $dingdang-gzh 按照固定 16px 正文版式、最新「十五秒口播」样章和现行行内 SVG 规范（首帧字形同为 15px）处理这篇公众号文章，并完成正文、排版、动画、imagegen 直接生成含字封面和本地预览。"
+  default_prompt: "使用 $dingdang-gzh 按照固定 16px 正文版式、最新「十五秒口播」样章和现行行内 SVG 规范（首帧字形同为 16px、2.5D 立体场景）处理这篇公众号文章，并完成正文、排版、动画、imagegen 直接生成含字封面和本地预览。"

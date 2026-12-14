@@ -141,6 +141,8 @@ class InlineWord:
             issues.append("须放在正文段落原词位置，使用 role=img 和 2–4 字原词 aria-label")
         if self.attrs.get("width") != str(width) or self.attrs.get("height") != "22" or view_box != ["0", "0", str(width), "22"]:
             issues.append("词盒应为 31/46/60×22，viewBox 与宽高一致")
+        if self.attrs.get("data-inline-depth") != "2.5d":
+            issues.append("插画须按 2.5D 标准绘制，并标注 data-inline-depth=\"2.5d\"")
         style = self.attrs.get("style") or ""
         declarations = {key.strip().lower(): value.strip().lower()
                         for key, _, value in (item.partition(":") for item in style.split(";"))}

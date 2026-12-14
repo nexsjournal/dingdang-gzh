@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>行内 SVG 动画 · 8 个词语</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: "PingFang SC", -apple-system, BlinkMacSystemFont, "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      color: #374151;
+      background: #fff;
+      accent-color: #08775f;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { width: min(100% - 48px, 652px); margin: 56px auto 72px; }
+    h1, h2, h3, p { margin: 0; }
+    h1 { color: #111827; font-size: clamp(26px, 5vw, 36px); font-weight: 640; letter-spacing: -.025em; line-height: 1.25; }
+    h2 { color: #182434; font-size: 17px; font-weight: 630; line-height: 1.4; }
+    header > p, .section-title > p { margin-top: 8px; color: #526273; font-size: 13px; line-height: 1.75; }
+    section { margin-top: 32px; }
+    .article { margin-top: 12px; border-top: 1px solid #dbe4e8; padding-top: 12px; }
+    .article p { margin: 4px 0; color: #1C1F26; font-size: 16px; font-weight: 400; line-height: 32px; letter-spacing: 0.3px; text-align: justify; }
+    .section-title { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+    .section-title > p { margin: 0; }
+    .transport { display: flex; align-items: center; gap: 12px; margin-top: 12px; padding: 8px 12px; border-radius: 6px; background: #f0f5f4; }
+    button, a { font: inherit; color: #076e58; }
+    button { flex: none; min-width: 64px; border: 1px solid #caddd7; border-radius: 4px; background: #fff; padding: 6px 10px; cursor: pointer; font-size: 13px; }
+    button:hover, a:hover { color: #064e3b; background: #e5f3ed; }
+    :focus-visible { outline: 2px solid #08775f; outline-offset: 3px; }
+    input { flex: 1; min-width: 24px; }
+    output { width: 5.6em; color: #526273; text-align: right; font-size: 11px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .gallery { padding: 0; margin: 8px 0 0; list-style: none; }
+    .gallery li { display: grid; grid-template-columns: 164px minmax(0, 1fr) auto; gap: 16px; align-items: center; min-height: 78px; border-bottom: 1px solid #e3e9ed; padding-block: 5px; }
+    .stage { display: grid; place-items: center; height: 64px; border-radius: 4px; background: #f7f9fa; }
+    .stage svg { transform: scale(2.2) !important; }
+    .caption h3 { color: #182434; font-size: 14px; font-weight: 630; }
+    .caption p { margin-top: 4px; color: #526273; font-size: 12px; line-height: 1.45; }
+    .gallery a { flex: none; padding: 6px; border-radius: 4px; text-decoration: none; font-size: 12px; white-space: nowrap; }
+    footer { margin-top: 24px; font-size: 13px; }
+    footer a { text-underline-offset: 3px; }
+    @media (max-width: 470px) {
+      main { width: calc(100% - 32px); margin-top: 32px; }
+      .gallery li { grid-template-columns: 118px minmax(0, 1fr) auto; gap: 10px; }
+      .stage svg { transform: scale(1.75) !important; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>行内 SVG 动画</h1>
+      <p>8 个词语，每轮 4.4 秒。文字进入句子，微缩场景在同一个词位展开。</p>
+    </header>
+    <section aria-labelledby="article-heading">
+      <h2 id="article-heading">正文混排</h2>
+      <div class="article">
+        <!-- ARTICLE -->
+      </div>
+    </section>
+    <section aria-labelledby="gallery-heading">
+      <div class="section-title">
+        <h2 id="gallery-heading">放大预览</h2>
+        <p>拖动时间轴逐帧查看</p>
+      </div>
+      <div class="transport">
+        <button type="button" id="play-toggle">暂停</button>
+        <input id="timeline" type="range" min="0" max="4.4" step="0.01" value="0" aria-label="预览时间">
+        <output id="time" for="timeline">0.00 / 4.40</output>
+      </div>
+      <ul class="gallery">
+        <!-- GALLERY -->
+      </ul>
+    </section>
+    <footer><a href="STANDARD.md">参考拆解与制作规范</a></footer>
+  </main>
+  <script>
+    const duration = 4.4;
+    const gallery = [...document.querySelectorAll('.stage svg')];
+    const article = [...document.querySelectorAll('.article svg')];
+    const toggle = document.querySelector('#play-toggle');
+    const timeline = document.querySelector('#timeline');
+    const time = document.querySelector('#time');
+    let playing = true;
+
+    function showTime(seconds) {
+      timeline.value = seconds;
+      time.value = `${seconds.toFixed(2)} / ${duration.toFixed(2)}`;
+    }
+
+    function setPlaying(next) {
+      playing = next;
+      toggle.textContent = next ? '暂停' : '播放';
+      for (const svg of [...gallery, ...article]) {
+        if (next) svg.unpauseAnimations();
+        else svg.pauseAnimations();
+      }
+    }
+
+    toggle.addEventListener('click', () => setPlaying(!playing));
+    timeline.addEventListener('input', () => {
+      setPlaying(false);
+      const seconds = Number(timeline.value);
+      gallery.forEach(svg => svg.setCurrentTime(seconds));
+      showTime(seconds);
+    });
+
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) setPlaying(false);
+
+    function updateTime() {
+      if (playing) showTime(gallery[0].getCurrentTime() % duration);
+      requestAnimationFrame(updateTime);
+    }
+
+    requestAnimationFrame(updateTime);
+  </script>
+</body>
+</html>

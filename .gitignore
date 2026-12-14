@@ -3,7 +3,10 @@ __pycache__/
 *.py[cod]
 
 # 本地工作产物
-output/
+output/*
+!output/inline-svg-demo/
+!output/inline-svg-demo/**
+output/inline-svg-demo/__pycache__/
 rewrites/
 research/
 .playwright-cli/

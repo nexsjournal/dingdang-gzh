@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="31" height="22" viewBox="0 0 31 22" style="display:inline-block;vertical-align:-5.7px;overflow:visible;transform:scale(1);margin:0 1px;" role="img" aria-label="导出">
+<svg xmlns="http://www.w3.org/2000/svg" width="31" height="22" viewBox="0 0 31 22" data-inline-depth="2.5d" style="display:inline-block;vertical-align:-5.7px;overflow:visible;transform:scale(1);margin:0 1px;" role="img" aria-label="导出">
   <g>
     <animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0;0.07;0.12;0.87;0.92;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" dur="4.4s" repeatCount="indefinite" />
     <g transform="translate(15.5 11)">
       <g>
         <animateTransform attributeName="transform" type="scale" values="1;1;.5;.5;1.06;1;1" keyTimes="0;0.07;0.12;0.87;0.92;0.95;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.23 1 0.32 1;0.23 1 0.32 1;0.45 0 0.55 1" dur="4.4s" repeatCount="indefinite" />
         <g transform="translate(-15.5 -11)">
-          <path d="M1.2 12.1V13.1H10.4V16C10.4 16.4 10.1 16.6 9.7 16.6C9.1 16.6 8.6 16.5 7.9 16.5L8.2 17.5H10.1C11 17.5 11.4 17.1 11.4 16.3V13.1H14.8V12.1H11.4V11.1H10.4V12.1H1.2ZM12.5 4.3H2.8V9.4C2.8 10.2 3.2 10.6 4.1 10.6H12.9C13.5 10.6 13.9 10.3 14.1 9.9C14.3 9.6 14.4 9.1 14.4 8.4L13.4 8.1C13.4 8.7 13.3 9.1 13.2 9.3C13.1 9.5 12.9 9.6 12.6 9.6H4.5C4.1 9.6 3.9 9.4 3.9 9V7.9H12.5V4.3ZM3.9 6.9V5.3H11.4V6.9H3.9ZM4.7 13.6 3.9 14.3C5 15.1 5.8 16 6.4 16.7L7.2 15.9C6.5 15.1 5.7 14.3 4.7 13.6Z" fill="currentColor" />
-          <path d="M27.1 9H23.6V3.7H22.4V9H18.9V4.9H17.9V10H22.4V15.5H18.2V11.4H17.1V16.6H27.8V17.4H28.9V11.4H27.8V15.5H23.6V10H28.1V4.9H27.1V9Z" fill="currentColor" />
+          <path d="M0.3 11.8V12.9H10V16C10 16.4 9.8 16.6 9.3 16.6C8.7 16.6 8.1 16.6 7.4 16.5L7.7 17.6H9.7C10.7 17.6 11.2 17.2 11.2 16.3V12.9H14.7V11.8H11.2V10.8H10V11.8H0.3ZM12.3 3.6H2V8.9C2 9.8 2.4 10.2 3.4 10.2H12.7C13.4 10.2 13.8 10 14 9.5C14.2 9.2 14.3 8.7 14.4 7.9L13.3 7.6C13.2 8.3 13.1 8.7 13 8.8C12.9 9 12.7 9.2 12.4 9.2H3.8C3.4 9.2 3.1 8.9 3.1 8.5V7.4H12.3V3.6ZM3.1 6.3V4.6H11.1V6.3H3.1ZM4 13.4 3.1 14.2C4.3 15.1 5.2 16 5.8 16.8L6.7 15.9C5.9 15.1 5 14.2 4 13.4Z" fill="currentColor" />
+          <path d="M27.8 8.5H24.1V2.9H22.9V8.5H19.2V4.1H18V9.6H22.9V15.5H18.4V11.1H17.2V16.6H28.6V17.5H29.8V11.1H28.6V15.5H24.1V9.6H29V4.1H27.8V8.5Z" fill="currentColor" />
         </g>
       </g>
     </g>

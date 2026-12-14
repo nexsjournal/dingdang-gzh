@@ -198,7 +198,7 @@ def process_story():
 GREEN = ('按声音选一遍', '每次只挪一条轨道', '手先离开进度条')
 YELLOW = ('辅音有没有被切薄', '短促的换气', '最后的尾音')
 CHAPTER_LABELS = ('TRANSCRIPT', 'BREATH', 'SYNC', 'FINAL CHECK')
-PARAGRAPH = 'margin:0 0 20px;font-size:15px;font-weight:400;line-height:2;letter-spacing:0.3px;text-align:justify;'
+PARAGRAPH = 'margin:0 0 20px;font-size:16px;font-weight:400;line-height:2;letter-spacing:0.3px;text-align:justify;'
 PRIMARY = ('display:inline-block;max-width:100%;box-sizing:border-box;vertical-align:baseline;background:#C3F84A;'
            'color:#152641;font-weight:700;line-height:1.65;padding:0 4px;border-radius:4px;margin:0 1px;white-space:normal;')
 SECONDARY = 'background:linear-gradient(rgba(255,255,255,0) 58%,#FCE7A6 58%);padding:0 2px;font-weight:600;color:#152641;'
@@ -222,11 +222,11 @@ def leaf(text):
 
 def chapter(number, title):
     image = skill_fragment('embed_chapter_number.py', str(number))
-    top = 24 if number == 1 else 64
+    top = 36 if number == 1 else 76
     return (f'<section style="margin:{top}px 0 28px;"><section style="display:flex;align-items:center;gap:14px;">'
             f'<p style="margin:0;line-height:1;flex-shrink:0;">{image}</p>'
             '<span style="width:1px;height:32px;background:#D8E4EE;flex-shrink:0;"><span leaf=""><br></span></span>'
-            '<section style="min-width:0;flex:1;"><p style="margin:0;font-size:18px;font-weight:800;color:#152641;'
+            '<section style="min-width:0;flex:1;"><p style="margin:0;font-size:18px;font-weight:800;color:#136CFC;'
             f'line-height:1.5;letter-spacing:0.5px;">{leaf(title)}</p>'
             '<p style="margin:5px 0 0;font-size:10px;font-weight:700;color:#C8CED5;letter-spacing:3px;line-height:1;">'
             f'{leaf(CHAPTER_LABELS[number - 1])}</p></section></section></section>')
@@ -250,7 +250,7 @@ def build():
         if block.startswith('> '):
             quoted = leaf(block.removeprefix('> '))
             content.append('<section style="margin:0 0 32px;border-left:1px solid #136CFC;padding-left:14px;">'
-                           '<p style="margin:0;font-size:15px;font-weight:700;color:#152641;line-height:2;'
+                           '<p style="margin:0;font-size:16px;font-weight:700;color:#152641;line-height:2;'
                            f'text-align:justify;">{quoted}</p></section>')
         elif block.startswith('## '):
             chapter_number += 1
