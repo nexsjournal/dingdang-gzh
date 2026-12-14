@@ -130,6 +130,11 @@ class LayoutTests(unittest.TestCase):
         for phrase in ("猫咪动作从本文推导", "动作库", "不复制它的构图、坐姿", "视为不合格，重出"):
             self.assertIn(phrase, guide)
         self.assertIn("不得沿用“坐桌前对着笔记本电脑”的默认姿势", skill)
+        for phrase in ("1:1 小方图", "画面最右侧", "x≈1101–1920"):
+            self.assertIn(phrase, guide)
+        self.assertIn("把裁切位置调到最右侧", draft)
+        self.assertIn("不能指定 1:1 小方图的裁切位置", draft)
+        self.assertIn("1:1 方图裁切位置与缩略图核验结果", skill)
         self.assertIn("最多尝试 3 个完整版本", guide)
         self.assertIn("不得用叠字兜底", guide)
         self.assertIn("[封面生成规范](cover-generation.md)", media)
