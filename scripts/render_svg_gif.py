@@ -128,8 +128,8 @@ def main() -> None:
     parser.add_argument("svg", type=Path)
     parser.add_argument("-o", "--out", required=True, type=Path)
     parser.add_argument("--duration", type=float, default=6)
-    parser.add_argument("--fps", type=int, default=6)
-    parser.add_argument("--width", type=int, default=750)
+    parser.add_argument("--fps", type=int, default=12)
+    parser.add_argument("--width", type=int, default=640)
     parser.add_argument("--browser", help="Chromium / Chrome 可执行文件路径")
     args = parser.parse_args()
     if not args.svg.is_file():
@@ -146,6 +146,12 @@ def main() -> None:
         print(f"SVG 转 GIF 失败：{type(exc).__name__}: {exc}", file=sys.stderr)
         sys.exit(1)
     print(f"已生成 {args.out}：{frames} 帧，{size / 1024:.0f} KB。请检查各阶段及微信草稿显示。")
+    if args.width > 640:
+        print(
+            "提醒：公众号实测会把 GIF 宽度压到 640px。超过 640px 的源图不会提高"
+            "线上清晰度，请按 640px 的移动端画布核对字号和细节。",
+            file=sys.stderr,
+        )
     if frames < 2:
         print("警告：输出只有一帧，请确认源 SVG 含动画。", file=sys.stderr)
 

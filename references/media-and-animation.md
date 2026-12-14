@@ -35,7 +35,7 @@
 保留 SVG 源文件；整幅 SVG 在微信端无法保留时，把**整幅动画**连同所有猫图层转成 GIF：
 
 ```bash
-python3 <SKILL_ROOT>/scripts/render_svg_gif.py 图解.svg -o 图解.gif --duration 6 --fps 6
+python3 <SKILL_ROOT>/scripts/render_svg_gif.py 图解.svg -o 图解.gif --duration 6 --fps 12 --width 640
 ```
 
 需要 Python Pillow、Playwright 和本机可用的 Chromium/Chrome；脚本会逐帧推进 SVG 动画时钟、渲染完整画面并合成为 GIF。这里的 Playwright/Chromium 只用于本地离线文件渲染，不用于打开、登录或操作在线网页；任何交互式网页任务仍必须使用 `$ego-browser`。若资源有本地相对路径，脚本会尝试将本地 PNG/JPEG/GIF/WebP 纳入 SVG；拒绝外部网络资源。`--duration` 按原 SVG 的实际循环时长设置，完成后检查首帧、各阶段及循环，必要时调节分辨率和帧率。不能渲染时交付源 SVG、说明原因并用用户可接受的静态图兜底，不能报告为动态成功。
@@ -46,15 +46,22 @@ python3 <SKILL_ROOT>/scripts/render_svg_gif.py 图解.svg -o 图解.gif --durati
 python3 <SKILL_ROOT>/scripts/create_process_motion.py \
   --labels "选题" "研究" "整理" "排版" "草稿" \
   --mode journey -o 过程图.svg
-python3 <SKILL_ROOT>/scripts/render_svg_gif.py 过程图.svg -o 过程图.gif --duration 7.6 --fps 8
+python3 <SKILL_ROOT>/scripts/render_svg_gif.py 过程图.svg -o 过程图.gif --duration 7.6 --fps 12 --width 640
 ```
 
 `journey` 使用折线路径，`track` 使用水平轨道，`storyboard` 使用三幕场景且必须恰好 3 个标签。`storyboard` 的 `--domain documents|engineering|migration|bank|api|chat|rag|agent|development|deployment|automation|design` 只是基准样片；最终文章必须按正文真实对象、环境和状态重新绘制，不能只换标题后直接使用。样例输出带 `data-process-template="benchmark"`，验证器会阻止它直接进入草稿。以上产出均为纯矢量，不依赖 `<image>` 或 base64；当前位置使用单一闪电，不在大图中绘制角色。过程图前后也不再额外放置猫咪或其他装饰大图。整图保留一层灰色圆角范围边框，但不要再加文章层图片框。步骤签采用“左侧编号徽标 + 右侧阶段名”的横排结构，编号与文字不得重叠；Track 闪电贴在对应节点下方。数量、放置位置、业务场景设计按[过程型大图动效](process-motion.md)和 [Storyboard 场景设计](storyboard-composition.md)决定。
 
 ## 进入微信后的检查
 
+公众号图片按手机 3 倍屏计算清晰度。2026-12-14 实测同一篇已发表文章，公众号静态 PNG 最多以约 `1080px` 宽提供，动画 GIF 固定以 `640px` 宽提供。手机内容区约 `350px` CSS 宽时，`1080px` 足够覆盖 3 倍屏，`640px` GIF 只有约 `1.83×`；因此 GIF 会被设备放大，即使源 SVG 很清晰，线上也会显得发虚。超过 640px 的 GIF 源图会在服务端缩回 640px，不能解决清晰度问题。
+
+- 全宽界面截图从 `360px` CSS 视口以 DPR 3 采集，目标成图约 `1080px` 宽，再用 `width:430px;max-width:100%;height:auto` 控制正文显示。不要上传 430px 宽的 DPR 1 手机截图作为全宽主图。
+- 宽幅过程动效按 `640px` 最终画布设计，而不是先画 1000 单位再整体缩小。关键标签在手机上应保持至少约 12–14px CSS 字号，必要时减少同屏步骤、改成两段或改为高分辨率静态图。
+- 动效 GIF 默认至少 12fps。保存前运行 `python3 <SKILL_ROOT>/scripts/check_wechat_image_quality.py article_dingdang-gzh.html`；它会把低于 3 倍屏预算的静态图和低于 2 倍屏、12fps 的 GIF 标出来。
+- 草稿和已发表页都要用约 390px、DPR 3 的移动端视口检查。滚动触发所有懒加载图片后，再比较 `naturalWidth / (显示 CSS 宽 × devicePixelRatio)`。静态图目标不低于 1；GIF 受 640px 上限影响，必须额外核对字号、线宽和播放节奏。
+
 GIF 要作为图片上传到公众号并等待完成；SVG 源文件和本地 HTML 保留在文章目录。保存并重新打开草稿，检查所有图片实际出现，动画播放多个阶段、每个猫咪姿势都在；若 GIF 无法上传，按后台允许的尺寸重新导出后重传。仅本地打开成功、文件能解码、或一次静态截图正常都不足以证明微信内正常。
 
-本地组装顶部横幅执行 `python3 <SKILL_ROOT>/scripts/embed_header.py --save header.html`，生成原生 SVG 片段并替换模板的 `{{顶部横幅}}`；平台不兼容时使用 `--format gif`，将新 GIF 作为图片上传。GIF 的 data URI 仅用于本地装配。需要制作兼容图时，以用户当前 SVG 为源运行 `render_svg_gif.py`，以 `--duration 9.6 --fps 10 --width 800` 输出到新路径，核查动画后再使用；不要擅自重建或覆盖用户提供的 SVG。
+本地组装顶部横幅执行 `python3 <SKILL_ROOT>/scripts/embed_header.py --save header.html`，生成原生 SVG 片段并替换模板的 `{{顶部横幅}}`；平台不兼容时使用 `--format gif`，将新 GIF 作为图片上传。GIF 的 data URI 仅用于本地装配。需要制作兼容图时，以用户当前 SVG 为源运行 `render_svg_gif.py`，以 `--duration 9.6 --fps 12 --width 640` 输出到新路径，核查动画后再使用；不要擅自重建或覆盖用户提供的 SVG。
 
 行内短语动画是用户要求的另一种用法，按[段落内 SVG 动效](inline-svg-animation.md)制作并逐篇验证；不要将整段文字无故烘焙为图片。公众号平台可能清洗 SVG 或其中的属性，发布前必须在实际草稿和可用的手机预览中检查；整幅图解失败时回到完整 GIF，不要只上传猫咪单张图而丢失图解。
