@@ -56,7 +56,7 @@ EDITORIAL_REQUIREMENTS = "".join(
 )
 
 
-def article(inner: str, padding: int = 0, editorial: bool = False) -> str:
+def article(inner: str, padding: int = 4, editorial: bool = False) -> str:
     return (f'<section style="padding:0 {padding}px;box-sizing:border-box;">'
             f'<p><span leaf="">正文</span></p>{inner}'
             f'{EDITORIAL_REQUIREMENTS if editorial else ""}</section>')
@@ -98,9 +98,9 @@ class LayoutTests(unittest.TestCase):
         preview = (ROOT / "output/inline-svg-demo/preview.template.html").read_text(encoding="utf-8")
         skill = (ROOT / "SKILL.md").read_text(encoding="utf-8")
         metadata = (ROOT / "agents/openai.yaml").read_text(encoding="utf-8")
-        self.assertIn("首帧词字固定按正文的 15px 字面、15px 步进生成", skill)
+        self.assertIn("首帧词字固定按 15px 字面、15px 步进生成", skill)
         self.assertIn("首帧字形同为 15px", metadata)
-        self.assertIn("`15px` 正文、`30px` 行高", guide)
+        self.assertIn("`16px` 正文、`32px` 行高", guide)
         self.assertIn("15px 字面、15px 步进", guide)
         self.assertIn("`y=3.6–17.6`", guide)
         self.assertNotIn("参考基准约 14px 字面、14.5px 字距", guide)
@@ -322,7 +322,7 @@ class LayoutTests(unittest.TestCase):
             self.assertIn(style, sample)
         self.assertNotIn("text-decoration-style:wavy", sample + template)
         self.assertNotIn("background:#F4F7FA", sample)
-        result = validate_gzh_html.validate(sample, ROOT / "examples")
+        result = validate_gzh_html.validate(sample, ROOT / "examples", gutter=0)
         self.assertFalse(result.errors, result.errors)
         self.assertGreaterEqual(result.secondary_highlights, 4)
         self.assertIn('data-inline-motion="journey-strip"', sample)
@@ -361,37 +361,48 @@ class LayoutTests(unittest.TestCase):
         preview = (ROOT / "examples/口播剪辑样例/preview.html").read_text(encoding="utf-8")
         template = (ROOT / "assets/template-dingdang-gzh.html").read_text(encoding="utf-8")
         style = (
-            "color:#1C1F26;font-size:15px;font-weight:400;"
+            "color:#1C1F26;font-size:16px;font-weight:400;"
             "line-height:2;letter-spacing:0.3px;"
         )
         self.assertIn(style, sample)
         self.assertIn(style, preview)
         self.assertIn(style, template)
         self.assertIn(
-            "margin:0 0 20px;font-size:15px;font-weight:400;line-height:2;letter-spacing:0.3px;",
+            "margin:0 0 20px;font-size:16px;font-weight:400;line-height:2;letter-spacing:0.3px;",
             template,
         )
+        self.assertIn("padding:0 4px;box-sizing:border-box", template)
         self.assertNotIn("font-size:14px;font-weight:350;line-height:1.9", sample + preview + template)
+
+    def test_chapter_number_and_title_use_theme_blue_with_more_space(self) -> None:
+        sample = (ROOT / "examples/口播剪辑样例/article_dingdang-gzh.html").read_text(encoding="utf-8")
+        template = (ROOT / "assets/template-dingdang-gzh.html").read_text(encoding="utf-8")
+        self.assertTrue((ROOT / "assets/chapter-numbers-blue/01.png").is_file())
+        self.assertIn("margin:36px 0 28px", template)
+        self.assertIn("font-size:18px;font-weight:800;color:#136CFC", template)
+        self.assertIn("margin:36px 0 28px", sample)
+        self.assertIn("margin:76px 0 28px", sample)
+        self.assertIn("font-size:18px;font-weight:800;color:#136CFC", sample)
 
     def test_fixed_body_typography_is_enforced(self) -> None:
         fixed = (
-            '<section style="width:100%;max-width:677px;margin:0 auto;padding:0;'
-            'box-sizing:border-box;color:#1C1F26;font-size:15px;font-weight:400;'
+            '<section style="width:100%;max-width:677px;margin:0 auto;padding:0 4px;'
+            'box-sizing:border-box;color:#1C1F26;font-size:16px;font-weight:400;'
             'line-height:2;letter-spacing:0.3px;">'
-            '<p style="margin:0 0 20px;font-size:15px;font-weight:400;line-height:2;'
+            '<p style="margin:0 0 20px;font-size:16px;font-weight:400;line-height:2;'
             'letter-spacing:0.3px;text-align:justify;"><span leaf="">正文</span></p></section>'
         )
         self.assertFalse(
             validate_gzh_html.validate(fixed, ROOT, require_typography=True).errors
         )
         smaller = (
-            fixed.replace("font-size:15px", "font-size:14px", 1)
+            fixed.replace("font-size:16px", "font-size:15px", 1)
             .replace("font-weight:400", "font-weight:350")
             .replace("line-height:2;", "line-height:1.9;")
             .replace("letter-spacing:0.3px", "letter-spacing:0.5px")
         )
         result = validate_gzh_html.validate(smaller, ROOT, require_typography=True)
-        self.assertTrue(any("15px" in message for message in result.errors), result.errors)
+        self.assertTrue(any("16px" in message for message in result.errors), result.errors)
         self.assertTrue(any("行高" in message for message in result.errors), result.errors)
 
     def test_unordered_list_leading_labels_use_theme_blue(self) -> None:
@@ -430,7 +441,7 @@ class LayoutTests(unittest.TestCase):
         self.assertIn("await task.finish({ keep: [] })", draft_workflow)
         self.assertIn("不要改用 Codex in-app Browser、Chrome、系统内置浏览器或 Playwright 操作后台", draft_workflow)
 
-    def test_root_uses_platform_gutter_without_double_indentation(self) -> None:
+    def test_root_adds_four_pixels_to_platform_gutter(self) -> None:
         self.assertFalse(validate_gzh_html.validate(article(''), ROOT).errors)
         self.assertTrue(any("根容器" in x for x in validate_gzh_html.validate(article('', 16), ROOT).errors))
         self.assertFalse(validate_gzh_html.validate(article('', 16), ROOT, gutter=16).errors)
@@ -447,7 +458,7 @@ class LayoutTests(unittest.TestCase):
 
     def test_reference_components_keep_local_insets_without_narrowing_body(self) -> None:
         sample = (ROOT / "examples/dingdang-gzh_示例.html").read_text(encoding="utf-8")
-        result = validate_gzh_html.validate(sample, ROOT / "examples")
+        result = validate_gzh_html.validate(sample, ROOT / "examples", gutter=0)
         self.assertFalse(result.errors, result.errors)
         too_wide = sample.replace("padding:5px;box-sizing:border-box", "padding:15px;box-sizing:border-box", 1)
         result = validate_gzh_html.validate(too_wide, ROOT / "examples")
@@ -668,7 +679,7 @@ class SvgTests(unittest.TestCase):
 
     def test_inline_example_retains_plain_text(self) -> None:
         content = (ROOT / "examples/inline-semantic-animation.html").read_text(encoding="utf-8")
-        result = validate_gzh_html.validate(content, ROOT / "examples")
+        result = validate_gzh_html.validate(content, ROOT / "examples", gutter=0)
         self.assertFalse(result.errors, result.errors)
 
         class TextCollector(HTMLParser):
@@ -1009,6 +1020,7 @@ class SvgTests(unittest.TestCase):
         result = validate_gzh_html.validate(
             sample,
             ROOT / "examples",
+            gutter=0,
             require_process_motion=True,
         )
         self.assertFalse(result.errors, result.errors)

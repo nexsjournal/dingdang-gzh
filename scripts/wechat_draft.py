@@ -115,7 +115,7 @@ def main() -> None:
     parser.add_argument("--author", default="人造人十号")
     parser.add_argument("--digest", default="")
     parser.add_argument("--source-url", default="")
-    parser.add_argument("--gutter", type=int, default=0)
+    parser.add_argument("--gutter", type=int, default=4)
     parser.add_argument(
         "--require-process-motion",
         action="store_true",

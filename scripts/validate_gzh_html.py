@@ -27,7 +27,7 @@ INLINE_SHAPES = {"path", "rect", "circle", "ellipse", "line", "polygon", "polyli
 INLINE_ANIMATIONS = {"animate", "animatetransform"}
 INLINE_ELEMENTS = INLINE_SHAPES | INLINE_ANIMATIONS | {"g", "title", "desc"}
 MIN_PROCESS_CYCLE_SECONDS = 5.6
-BODY_FONT_SIZE = "15px"
+BODY_FONT_SIZE = "16px"
 BODY_FONT_WEIGHT = "400"
 BODY_LINE_HEIGHT = "2"
 BODY_COLOR = "#1c1f26"
@@ -479,7 +479,7 @@ class Checker(HTMLParser):
                     actual = {key: declarations.get(key, "") for key in expected}
                     if actual != expected:
                         self.result.error(
-                            "正文根容器排版必须固定为 15px、行高 2、字重 400、"
+                            "正文根容器排版必须固定为 16px、行高 2、字重 400、"
                             "#1C1F26、字距 0.3px"
                         )
             else:
@@ -492,9 +492,9 @@ class Checker(HTMLParser):
         if tag == "p" and not inside_svg and self.require_typography:
             declarations = css_declarations(style)
             font_size = declarations.get("font-size")
-            if declarations.get("text-align") == "justify" and font_size in {"13px", "14px"}:
+            if declarations.get("text-align") == "justify" and font_size in {"13px", "14px", "15px"}:
                 self.result.error(
-                    "正文段落字号必须固定为 15px，不能缩小为 13px 或 14px"
+                    "正文段落字号必须固定为 16px，不能缩小为 13px、14px 或 15px"
                 )
             if declarations.get("text-align") == "justify" and font_size in {None, BODY_FONT_SIZE}:
                 line_height = declarations.get("line-height")
@@ -584,7 +584,7 @@ def validate(
     content: str,
     file_dir: Path,
     stage: str = "local",
-    gutter: int = 0,
+    gutter: int = 4,
     require_emphasis: bool = False,
     require_process_motion: bool = False,
     require_typography: bool = False,
@@ -672,7 +672,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("file", type=Path)
     parser.add_argument("--stage", choices=("local", "api"), default="local")
-    parser.add_argument("--gutter", type=int, default=0, help="根容器每侧像素；默认由微信页面提供留白")
+    parser.add_argument("--gutter", type=int, default=4, help="根容器每侧像素；默认 4px，叠加微信页面自身留白")
     parser.add_argument(
         "--require-emphasis",
         action="store_true",
@@ -686,7 +686,7 @@ def main() -> None:
     parser.add_argument(
         "--require-typography",
         action="store_true",
-        help="强制正文固定为 15px、行高 2、字重 400、#1C1F26、字距 0.3px",
+        help="强制正文固定为 16px、行高 2、字重 400、#1C1F26、字距 0.3px",
     )
     args = parser.parse_args()
     if not 0 <= args.gutter <= 40:

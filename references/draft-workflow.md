@@ -2,7 +2,7 @@
 
 本 Skill 的终点是草稿箱。**不点击发表、群发、发布、定时发布或最终确认，也不调用发布接口**；最终操作由用户本人完成。
 
-文章经过写稿或改写时，进入后台前先运行 `python3 <SKILL_ROOT>/scripts/check_article_voice.py article.md`，修复两代 AI 模板、客服免责腔、伪口语装活人套话和明显节奏问题，再朗读开头、转折和结尾；自动检查通过不等于文章已经像作者说话。只排版既有原文时跳过文风检查。随后运行 `python3 <SKILL_ROOT>/scripts/validate_gzh_html.py 正文.html --require-emphasis --require-typography`。验证器会强制正文保持 15px、行高 2、字重 400、`#1C1F26` 和 0.3px 字距；同时按正文中文字符数检查硬下限：不足 800 字时绿色、浅黄各至少 3 处且动画至少 3 个；800–2000 字各至少 4 处且动画至少 4 个；2000–4000 字至少 6 处绿色、6 处浅黄和 5 个动画；超过 4000 字至少 8 处绿色、8 处浅黄和 6 个动画。缺少绿色主重点、浅黄次重点或真正带 SMIL 的正文行内动画时，先回到 [重点与动画规划](emphasis-and-motion-planning.md) 补齐并重新预览，不能直接存草稿。文章包含过程展示时再加 `--require-process-motion`，按[过程型大图动效](process-motion.md)和 [Storyboard 场景设计](storyboard-composition.md)核对短文 1 个、中长文 2 个、超长文 3 个。生成器样片带有 `data-process-template="benchmark"`；最终正文必须根据该文章的真实对象和状态重绘并移除标记，验证器发现基准样片时会阻止进入草稿。
+文章经过写稿或改写时，进入后台前先运行 `python3 <SKILL_ROOT>/scripts/check_article_voice.py article.md`，修复两代 AI 模板、客服免责腔、伪口语装活人套话和明显节奏问题，再朗读开头、转折和结尾；自动检查通过不等于文章已经像作者说话。只排版既有原文时跳过文风检查。随后运行 `python3 <SKILL_ROOT>/scripts/validate_gzh_html.py 正文.html --require-emphasis --require-typography`。验证器会强制正文保持 16px、行高 2、字重 400、`#1C1F26`、0.3px 字距和根容器左右各 4px；同时按正文中文字符数检查硬下限：不足 800 字时绿色、浅黄各至少 3 处且动画至少 3 个；800–2000 字各至少 4 处且动画至少 4 个；2000–4000 字至少 6 处绿色、6 处浅黄和 5 个动画；超过 4000 字至少 8 处绿色、8 处浅黄和 6 个动画。缺少绿色主重点、浅黄次重点或真正带 SMIL 的正文行内动画时，先回到 [重点与动画规划](emphasis-and-motion-planning.md) 补齐并重新预览，不能直接存草稿。文章包含过程展示时再加 `--require-process-motion`，按[过程型大图动效](process-motion.md)和 [Storyboard 场景设计](storyboard-composition.md)核对短文 1 个、中长文 2 个、超长文 3 个。生成器样片带有 `data-process-template="benchmark"`；最终正文必须根据该文章的真实对象和状态重绘并移除标记，验证器发现基准样片时会阻止进入草稿。
 
 ## 微信后台
 
