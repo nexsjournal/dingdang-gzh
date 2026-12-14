@@ -127,6 +127,9 @@ class LayoutTests(unittest.TestCase):
             self.assertIn(method, skill)
         self.assertIn("referenced_image_paths", guide)
         self.assertIn("assets/cover-style-reference.png", guide)
+        for phrase in ("猫咪动作从本文推导", "动作库", "不复制它的构图、坐姿", "视为不合格，重出"):
+            self.assertIn(phrase, guide)
+        self.assertIn("不得沿用“坐桌前对着笔记本电脑”的默认姿势", skill)
         self.assertIn("最多尝试 3 个完整版本", guide)
         self.assertIn("不得用叠字兜底", guide)
         self.assertIn("[封面生成规范](cover-generation.md)", media)
