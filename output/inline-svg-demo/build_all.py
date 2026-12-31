@@ -2,7 +2,7 @@ from base64 import b64encode
 from pathlib import Path
 from xml.etree import ElementTree
 
-from engine import EASE_IN_OUT, EASE_OUT, LINEAR, anim, fade_group, flash, motion, rise, shadow, sparkle, wrap_svg, wrap_text_morph
+from engine import EASE_IN_OUT, EASE_OUT, LINEAR, anim, fade_group, flash, motion, rise, shadow, sparkle, wrap_scene, wrap_svg, wrap_text_morph
 from scenes_second import SECOND_SCENES
 
 
@@ -274,7 +274,7 @@ SCENES = [
 
 
 def render_word(word, scene, delay=0):
-    artwork = fade_group(scene(), .085, .127, .844, .887)
+    artwork = fade_group(wrap_scene(scene()), .085, .127, .844, .887)
     root = wrap_svg(word, wrap_text_morph(word) + artwork)
     if delay:
         for tag in ('animate', 'animateTransform'):

@@ -14,7 +14,7 @@ import urllib.request
 from html.parser import HTMLParser
 from pathlib import Path
 
-from validate_gzh_html import INLINE_WORD_WIDTHS, report, validate, wechat_image_url
+from validate_gzh_html import INLINE_WORD_HEIGHT, INLINE_WORD_WIDTHS, report, validate, wechat_image_url
 
 API_BASE = "https://api.weixin.qq.com"
 
@@ -37,7 +37,8 @@ class ContentSummary(HTMLParser):
         elif tag == "svg":
             self.svgs += 1
             self.svg_depth += 1
-            if self.svg_depth == 1 and data.get("height") == "22" and data.get("width") in {str(width) for width in INLINE_WORD_WIDTHS.values()}:
+            if (self.svg_depth == 1 and data.get("height") == INLINE_WORD_HEIGHT
+                    and data.get("width") in {str(width) for width in INLINE_WORD_WIDTHS.values()}):
                 self.inline_glyphs = []
                 keys = ("aria-label", "role", "width", "height", "viewbox")
                 self.inline_words.append((tuple(data.get(key) for key in keys), self.inline_glyphs))
@@ -115,7 +116,7 @@ def main() -> None:
     parser.add_argument("--author", default="人造人十号")
     parser.add_argument("--digest", default="")
     parser.add_argument("--source-url", default="")
-    parser.add_argument("--gutter", type=int, default=4)
+    parser.add_argument("--gutter", type=int, default=8)
     parser.add_argument(
         "--require-process-motion",
         action="store_true",

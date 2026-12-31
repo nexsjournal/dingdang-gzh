@@ -10,9 +10,13 @@ DURATION = '4.4s'
 EASE_IN_OUT = '0.45 0 0.55 1'
 EASE_OUT = '0.23 1 0.32 1'
 LINEAR = '0 0 1 1'
-TEXT_SIZE = 16.0
-TEXT_STEP = 16.0
-TEXT_BASELINE = 16.0
+BASE_SCENE_SIZE = 16.0
+TEXT_SIZE = 17.0
+TEXT_STEP = 17.0
+TEXT_BASELINE = 17.0
+BOX_HEIGHT = 23.4
+VERTICAL_ALIGN = -6.1
+SCENE_SCALE = TEXT_SIZE / BASE_SCENE_SIZE
 
 
 @lru_cache(maxsize=1)
@@ -32,8 +36,8 @@ def number(value, precision=4):
 
 
 def width_for_text(text):
-    # 固定词盒沿用 31/46/60；16px 字形可压到盒边，左右由 1px margin 提供呼吸位。
-    return {2: 31, 3: 46, 4: 60}[len(text)]
+    # 17px 字形可压到盒边，左右由 1px margin 提供呼吸位。
+    return {2: 33, 3: 49, 4: 64}[len(text)]
 
 
 def text_to_paths(text, width):
@@ -78,19 +82,27 @@ def anim_tf(kind, values, times, splines=None):
 def wrap_text_morph(text):
     width = width_for_text(text)
     center = number(width / 2)
+    center_y = number(BOX_HEIGHT / 2, 2)
     fade = anim('opacity', ['1', '1', '0', '0', '1', '1'],
                 [0, .07, .12, .87, .92, 1], [EASE_IN_OUT] * 5)
     scale = anim_tf('scale', ['1', '1', '.5', '.5', '1.06', '1', '1'],
                     [0, .07, .12, .87, .92, .95, 1], [EASE_IN_OUT] * 3 + [EASE_OUT] * 2 + [EASE_IN_OUT])
-    return (f'<g>{fade}<g transform="translate({center} 11)"><g>{scale}'
-            f'<g transform="translate(-{center} -11)">{text_to_paths(text, width)}</g></g></g></g>')
+    return (f'<g>{fade}<g transform="translate({center} {center_y})"><g>{scale}'
+            f'<g transform="translate(-{center} -{center_y})">{text_to_paths(text, width)}</g></g></g></g>')
+
+
+def wrap_scene(inner):
+    return f'<g transform="scale({number(SCENE_SCALE)})">{inner}</g>'
 
 
 def wrap_svg(word, inner):
     width = width_for_text(word)
-    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="22" viewBox="0 0 {width} 22" '
+    height = number(BOX_HEIGHT, 1)
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
+            f'viewBox="0 0 {width} {height}" '
             f'data-inline-depth="2.5d" '
-            f'style="display:inline-block;vertical-align:-5.7px;overflow:visible;transform:scale(1);margin:0 1px;" '
+            f'style="display:inline-block;vertical-align:{number(VERTICAL_ALIGN, 1)}px;'
+            f'overflow:visible;transform:scale(1);margin:0 1px;" '
             f'role="img" aria-label="{word}">{inner}</svg>')
 
 

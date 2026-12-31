@@ -22,12 +22,14 @@ BAD_TAGS = {"html", "head", "body", "div", "script", "iframe", "table", "thead",
 CJK = re.compile(r"[\u3400-\u9fff]")
 WECHAT_IMAGE_HOSTS = ("mmbiz.qpic.cn", "mmbiz.qlogo.cn")
 INLINE_CYCLE_SECONDS = 4.4
-INLINE_WORD_WIDTHS = {2: 31, 3: 46, 4: 60}
+INLINE_WORD_WIDTHS = {2: 33, 3: 49, 4: 64}
+INLINE_WORD_HEIGHT = "23.4"
+INLINE_VERTICAL_ALIGN = "-6.1px"
 INLINE_SHAPES = {"path", "rect", "circle", "ellipse", "line", "polygon", "polyline"}
 INLINE_ANIMATIONS = {"animate", "animatetransform"}
 INLINE_ELEMENTS = INLINE_SHAPES | INLINE_ANIMATIONS | {"g", "title", "desc"}
 MIN_PROCESS_CYCLE_SECONDS = 5.6
-BODY_FONT_SIZE = "16px"
+BODY_FONT_SIZE = "17px"
 BODY_FONT_WEIGHT = "400"
 BODY_LINE_HEIGHT = "2"
 BODY_COLOR = "#1c1f26"
@@ -139,16 +141,17 @@ class InlineWord:
         if (not self.in_paragraph or not width or self.attrs.get("role") != "img"
                 or self.attrs.get("aria-label") != self.label or self.attrs.get("aria-hidden") == "true"):
             issues.append("须放在正文段落原词位置，使用 role=img 和 2–4 字原词 aria-label")
-        if self.attrs.get("width") != str(width) or self.attrs.get("height") != "22" or view_box != ["0", "0", str(width), "22"]:
-            issues.append("词盒应为 31/46/60×22，viewBox 与宽高一致")
+        if (self.attrs.get("width") != str(width) or self.attrs.get("height") != INLINE_WORD_HEIGHT
+                or view_box != ["0", "0", str(width), INLINE_WORD_HEIGHT]):
+            issues.append("词盒应为 33/49/64×23.4，viewBox 与宽高一致")
         if self.attrs.get("data-inline-depth") != "2.5d":
             issues.append("插画须按 2.5D 标准绘制，并标注 data-inline-depth=\"2.5d\"")
         style = self.attrs.get("style") or ""
         declarations = {key.strip().lower(): value.strip().lower()
                         for key, _, value in (item.partition(":") for item in style.split(";"))}
-        if (declarations.get("display") != "inline-block" or declarations.get("vertical-align") != "-5.7px"
+        if (declarations.get("display") != "inline-block" or declarations.get("vertical-align") != INLINE_VERTICAL_ALIGN
                 or declarations.get("overflow") != "visible" or css_sides(style, "margin") != ("1px", "1px")):
-            issues.append("缺少行内词盒样式（inline-block、-5.7px 基线、左右 1px 间距、overflow:visible）")
+            issues.append("缺少行内词盒样式（inline-block、-6.1px 基线、左右 1px 间距、overflow:visible）")
         if len(self.timings) != 1 or any(
             duration != INLINE_CYCLE_SECONDS or begin < 0 or not math.isfinite(begin) or repeat != "indefinite"
             for duration, begin, repeat in self.timings
@@ -481,7 +484,7 @@ class Checker(HTMLParser):
                     actual = {key: declarations.get(key, "") for key in expected}
                     if actual != expected:
                         self.result.error(
-                            "正文根容器排版必须固定为 16px、行高 2、字重 400、"
+                            "正文根容器排版必须固定为 17px、行高 2、字重 400、"
                             "#1C1F26、字距 0.3px"
                         )
             else:
@@ -494,9 +497,9 @@ class Checker(HTMLParser):
         if tag == "p" and not inside_svg and self.require_typography:
             declarations = css_declarations(style)
             font_size = declarations.get("font-size")
-            if declarations.get("text-align") == "justify" and font_size in {"13px", "14px", "15px"}:
+            if declarations.get("text-align") == "justify" and font_size not in {None, BODY_FONT_SIZE}:
                 self.result.error(
-                    "正文段落字号必须固定为 16px，不能缩小为 13px、14px 或 15px"
+                    "正文段落字号必须固定为 17px，不能缩小或覆盖为 13px、14px、15px、16px 等字号"
                 )
             if declarations.get("text-align") == "justify" and font_size in {None, BODY_FONT_SIZE}:
                 line_height = declarations.get("line-height")
@@ -586,7 +589,7 @@ def validate(
     content: str,
     file_dir: Path,
     stage: str = "local",
-    gutter: int = 4,
+    gutter: int = 8,
     require_emphasis: bool = False,
     require_process_motion: bool = False,
     require_typography: bool = False,
@@ -620,7 +623,7 @@ def validate(
         if result.inline_animations < result.required_inline_animations:
             result.error(
                 f"正文行内动画不足：正文 {result.body_cjk_chars} 个中文字符，"
-                f"当前档位至少需要 {result.required_inline_animations} 个 22px 高、"
+                f"当前档位至少需要 {result.required_inline_animations} 个 23.4px 高、"
                 f"{INLINE_CYCLE_SECONDS:g}s 循环的词位 SVG"
             )
     if require_process_motion:
@@ -674,11 +677,11 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("file", type=Path)
     parser.add_argument("--stage", choices=("local", "api"), default="local")
-    parser.add_argument("--gutter", type=int, default=4, help="根容器每侧像素；默认 4px，叠加微信页面自身留白")
+    parser.add_argument("--gutter", type=int, default=8, help="根容器每侧像素；默认 8px，叠加微信页面自身留白")
     parser.add_argument(
         "--require-emphasis",
         action="store_true",
-        help="按正文长度检查重点短语和 22px 高、4.4s 循环的行内词位 SVG 数量",
+        help="按正文长度检查重点短语和 23.4px 高、4.4s 循环的行内词位 SVG 数量",
     )
     parser.add_argument(
         "--require-process-motion",
@@ -688,7 +691,7 @@ def main() -> None:
     parser.add_argument(
         "--require-typography",
         action="store_true",
-        help="强制正文固定为 16px、行高 2、字重 400、#1C1F26、字距 0.3px",
+        help="强制正文固定为 17px、行高 2、字重 400、#1C1F26、字距 0.3px",
     )
     args = parser.parse_args()
     if not 0 <= args.gutter <= 40:
